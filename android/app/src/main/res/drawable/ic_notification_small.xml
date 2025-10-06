@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="16dp"
+    android:height="16dp"
+    android:viewportWidth="16"
+    android:viewportHeight="16">
+    
+    <!-- Fondo negro -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M8,1C4.13,1 1,4.13 1,8s3.13,7 7,7 7,-3.13 7,-7S11.87,1 8,1z"/>
+    
+    <!-- Icono de terminal/hacker -->
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M5,5h6v1H5z"/>
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M5,7h5v1H5z"/>
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M5,9h4v1H5z"/>
+    
+    <!-- Cursor parpadeante -->
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M9,10h1v1H9z"/>
+</vector>
